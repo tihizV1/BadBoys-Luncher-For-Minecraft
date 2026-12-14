@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "pvp-1.20.4",
+      "name": "1.20.4 PvP & FPS Boost",
+      "mc": "1.20.4",
+      "loader": "fabric",
+      "java": 17,
+      "mods": [
+        {
+          "id": "badboys",
+          "name": "Badboys Mod",
+          "file": "badboys-mod.jar",
+          "url": "https://github.com/tihizV1/badboys-mod/releases/latest/download/badboys-mod-1.20.4.jar",
+          "default": true
+        },
+        {
+          "id": "fabric-api",
+          "name": "Fabric API (requis)",
+          "file": "fabric-api.jar",
+          "modrinth": "fabric-api",
+          "default": true
+        },
+        {
+          "id": "sodium",
+          "name": "Sodium",
+          "file": "sodium.jar",
+          "modrinth": "sodium",
+          "default": true
+        },
+        {
+          "id": "lithium",
+          "name": "Lithium",
+          "file": "lithium.jar",
+          "modrinth": "lithium",
+          "default": true
+        },
+        {
+          "id": "indium",
+          "name": "Indium",
+          "file": "indium.jar",
+          "modrinth": "indium",
+          "default": true
+        },
+        {
+          "id": "iris",
+          "name": "Iris Shaders",
+          "file": "iris.jar",
+          "modrinth": "iris",
+          "default": false
+        },
+        {
+          "id": "modmenu",
+          "name": "Mod Menu",
+          "file": "modmenu.jar",
+          "modrinth": "modmenu",
+          "default": false
+        },
+        {
+          "id": "customskinloader",
+          "name": "CustomSkinLoader (capes)",
+          "file": "customskinloader.jar",
+          "modrinth": "customskinloader",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "pvp-1.8.9",
+      "name": "1.8.9 PvP",
+      "mc": "1.8.9",
+      "loader": "forge",
+      "java": 8,
+      "forge": {
+        "versionId": "1.8.9-forge1.8.9-11.15.1.2318-1.8.9",
+        "file": "forge-1.8.9-11.15.1.2318-1.8.9-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.8.9-11.15.1.2318-1.8.9/forge-1.8.9-11.15.1.2318-1.8.9-installer.jar"
+      },
+      "mods": [
+        {
+          "id": "badboys",
+          "name": "Badboys Mod",
+          "file": "badboys-mod.jar",
+          "url": "https://github.com/tihizV1/badboys-mod/releases/latest/download/badboys-mod-1.8.9.jar",
+          "default": true
+        },
+        {
+          "id": "patcher",
+          "name": "Patcher (FPS)",
+          "file": "Patcher.jar",
+          "default": true
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-13",
+      "title": "Lancement de Badboys Launcher",
+      "text": "Mode hors-ligne, profils 1.8.9 PvP et 1.20.4 FPS Boost, mods activables en un clic."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Serveur favori",
+      "text": "Renseigne ton serveur dans Paramètres pour rejoindre directement au lancement."
+    }
+  ]
+}
