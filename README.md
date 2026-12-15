@@ -2,11 +2,9 @@
 
 # 😈 BadBoys Launcher
 
-\<p align="center">   \<img src="[https://placehold.co/800x250/171717/FF3333?text=BADBOYS+LAUNCHER](https://placehold.co/800x250/171717/FF3333?text=BADBOYS+LAUNCHER)" alt="BadBoys Launcher Banner"> \</p>
+🔥 Le launcher Minecraft nouvelle génération 🔥
 
-\<h3 align="center">🔥 Le launcher Minecraft nouvelle génération 🔥\</h3>
-
-\<p align="center">   Un launcher conçu pour offrir une expérience Minecraft unique, fluide et immersive. \</p>
+Un launcher conçu pour offrir une expérience Minecraft unique, fluide et immersive. 
 
 ---
 
@@ -30,7 +28,7 @@ Profitez d'une interface personnalisée aux couleurs de BadBoys, d'un accès rap
 
 ## 📸 Screenshots
 
-\<p align="center">   \<i>Les captures d'écran du launcher seront bientôt disponibles.\</i> \</p>
+Les captures d'écran du launcher seront bientôt disponibles.
 
 ## 💻 Installation
 
@@ -63,8 +61,8 @@ Minecraft est une marque déposée de Mojang Studios.
 
 ---
 
-\<p align="center">
-&#x20; \<b>😈 BADBOYS — PLAY DIFFERENT.\</b>
-&#x20; \<br>
+
+&#x20; 😈 BADBOYS — PLAY DIFFERENT.
+&#x20; 
 &#x20; Made with ❤️ by the BadBoys Team
-\</p>
+
